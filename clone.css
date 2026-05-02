@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  background: #eee;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 900px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+}
+
+.header {
+  grid-column: span 2;
+  height: 150px;
+  background: url("https://images.unsplash.com/photo-1521336575822-6da63fb45455") center/cover;
+  position: relative;
+}
+
+@media (max-width: 1000px) {
+  .actions {
+    position: absolute;
+    margin-top: 10px;
+
+    text-align: center;
+  }
+}
+
+.actions {
+  position: absolute;
+  right: 40px;
+  top: 20px;
+}
+
+.actions button {
+  border: none;
+  padding: 8px 15px;
+  margin-left: 40px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+      transform: scale(1.05);
+    }
+
+.follow {
+  background: #e91e63;
+  color: white;
+}
+
+.view {
+  background: white;
+}
+
+.left {
+  background: linear-gradient(135deg, #d81b60, #8e24aa);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+
+.avatar {
+  position: relative;
+  margin-top: -70px;
+}
+
+.avatar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid white;
+}
+
+.online {
+  width: 12px;
+  height: 12px;
+  background: limegreen;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 10px;
+  right: 30px;
+}
+
+.left h2 {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.role {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+
+.socials span {
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.stats h3 {
+  margin: 0;
+}
+
+.stats p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.about {
+  padding: 20px;
+}
+
+.about h3 {
+  color: #e91e63;
+}
+
+.about p {
+  font-size: 14px;
+  line-height: 1.5;
+}
